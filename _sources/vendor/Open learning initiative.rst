@@ -14,7 +14,7 @@ An XBlock provides a way to place dropdown questions inline with other text, for
 
 **Status:** Active
 
-**Last Commit:** 2026-10-21
+**Last Commit:** 2026-10-26
 
 **URL:** https://github.com/openedx/xblock-drag-and-drop-v2
 
