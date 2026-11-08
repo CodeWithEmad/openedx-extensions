@@ -56,7 +56,7 @@ AI Coach Xblock helps learner in improving their answers by levering power of AI
 
 **Status:** Active
 
-**Last Commit:** 2025-03-12
+**Last Commit:** 2026-11-05
 
 **URL:** https://github.com/edly-io/ai-coach-xblock
 
@@ -308,7 +308,7 @@ The hinter is compatible with numerical input and text input type problems.
 
 **Status:** Active
 
-**Last Commit:** 2026-10-28
+**Last Commit:** 2026-11-02
 
 **URL:** https://github.com/openedx/crowdsourcehinter
 

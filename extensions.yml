@@ -29,7 +29,7 @@ xblocks:
     url: https://github.com/edly-io/ai-coach-xblock
     image: docs/_images/ai-coach-xblock.png
     status: Active
-    last_commit: 2025-03-12
+    last_commit: 2026-11-05
 
   - name: Audio XBlock
     description: This is a simple XBlock which will play audio files as an HTML5 audio element. If unavailable, it will fall back to an embed element.
@@ -154,7 +154,7 @@ xblocks:
     url: https://github.com/openedx/crowdsourcehinter
     image: docs/_images/crowdsource-hinter-xblock.png
     status: Active
-    last_commit: 2026-10-28
+    last_commit: 2026-11-02
 
   # D
   - name: Dialogs XBlock
@@ -185,7 +185,7 @@ xblocks:
     url: https://github.com/openedx/xblock-drag-and-drop-v2
     image: docs/_images/drag-and-drop-problem-xblock.png
     status: Active
-    last_commit: 2026-10-26
+    last_commit: 2026-11-04
 
   # E
   - name: End of Course Journal XBlock
@@ -270,7 +270,7 @@ xblocks:
     url: https://github.com/openedx/xblock-google-drive
     image: docs/_images/google-drive-calendar-xblock.png
     status: Active
-    last_commit: 2026-10-26
+    last_commit: 2026-11-04
 
   - name: Grade Fetcher XBlock
     description: |
@@ -310,7 +310,7 @@ xblocks:
     url: https://github.com/edly-io/h5pxblock
     image: docs/_images/h5p-xblock.png
     status: Active
-    last_commit: 2026-10-16
+    last_commit: 2026-11-05
 
   - name: HTML XBlock
     description: A new HTML XBlock that is designed with security and embedding in mind.
@@ -332,7 +332,7 @@ xblocks:
     url: https://github.com/openedx/xblock-image-explorer
     image: docs/_images/image-explorer-xblock.png
     status: Active
-    last_commit: 2026-10-26
+    last_commit: 2026-11-04
 
   - name: Image Modal XBlock
     description: An XBlock provides a way to place dropdown questions inline with other text, for example, in a paragraph.
@@ -352,7 +352,7 @@ xblocks:
     url: https://github.com/openedx/xblock-drag-and-drop-v2
     image: docs/_images/inline-dropdown-xblock.png
     status: Active
-    last_commit: 2026-10-26
+    last_commit: 2026-11-04
 
   # J
   - name: Jupyter Notebook Viewer
@@ -395,7 +395,7 @@ xblocks:
     vendor: Open edX
     url: https://github.com/openedx/xblock-lti-consumer
     status: Active
-    last_commit: 2026-10-30
+    last_commit: 2026-11-06
 
   # M
   - name: MindMap XBlock
@@ -499,7 +499,7 @@ xblocks:
     url: https://github.com/open-craft/problem-builder
     image: docs/_images/problem-builder-xblock.png
     status: Active
-    last_commit: 2026-07-28
+    last_commit: 2026-11-06
 
   - name: ProctorU xBlock
     description: |
@@ -526,7 +526,7 @@ xblocks:
     url: https://github.com/openedx/RecommenderXBlock
     image: docs/_images/recommender-xblock.png
     status: Active
-    last_commit: 2026-10-26
+    last_commit: 2026-11-02
 
   # S
   - name: SchoolYourself XBlock
@@ -551,7 +551,7 @@ xblocks:
     url: https://github.com/overhangio/openedx-scorm-xblock
     image: docs/_images/scorm-xblock.png
     status: Active
-    last_commit: 2026-10-09
+    last_commit: 2026-11-05
 
   - name: Skyroom XBlock
     description: An XBlock for integrating Open edX and Skyroom. Skyroom is an Online Classroom service.
@@ -581,7 +581,7 @@ xblocks:
     url: https://github.com/edly-io/xblock-sortable
     image: docs/_images/sortable-xblock.png
     status: Active
-    last_commit: 2026-10-15
+    last_commit: 2026-11-05
 
   - name: SQL Grader XBlock
     description: |
@@ -617,7 +617,7 @@ xblocks:
     vendor: MIT Office of Digital Learning
     url: https://github.com/openedx/staff_graded-xblock
     status: Active
-    last_commit: 2026-10-29
+    last_commit: 2026-11-02
 
   - name: Submit and Compare XBlock
     description: |
@@ -673,4 +673,4 @@ xblocks:
     url: https://github.com/openedx/xblock-skill-tagging
     image: docs/_images/xblock-skill-tagging-1.png
     status: Active
-    last_commit: 2026-10-30
+    last_commit: 2026-11-06
