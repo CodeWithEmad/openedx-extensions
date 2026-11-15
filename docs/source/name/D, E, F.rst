@@ -14,7 +14,7 @@ XBlock to display "Add and Continue" Dialogs Open edX LMS.
 
 **Status:** Active
 
-**Last Commit:** 2026-10-21
+**Last Commit:** 2026-11-09
 
 **URL:** https://github.com/eol-uchile/eol-dialogs-xblock
 
@@ -56,7 +56,7 @@ Enhance your courses with interactive drag-and-drop problems, making learning mo
 
 **Status:** Active
 
-**Last Commit:** 2026-11-04
+**Last Commit:** 2026-11-09
 
 **URL:** https://github.com/openedx/xblock-drag-and-drop-v2
 

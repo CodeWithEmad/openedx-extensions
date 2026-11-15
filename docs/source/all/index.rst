@@ -308,7 +308,7 @@ The hinter is compatible with numerical input and text input type problems.
 
 **Status:** Active
 
-**Last Commit:** 2026-11-02
+**Last Commit:** 2026-11-14
 
 **URL:** https://github.com/openedx/crowdsourcehinter
 
@@ -329,7 +329,7 @@ XBlock to display "Add and Continue" Dialogs Open edX LMS.
 
 **Status:** Active
 
-**Last Commit:** 2026-10-21
+**Last Commit:** 2026-11-09
 
 **URL:** https://github.com/eol-uchile/eol-dialogs-xblock
 
@@ -371,7 +371,7 @@ Enhance your courses with interactive drag-and-drop problems, making learning mo
 
 **Status:** Active
 
-**Last Commit:** 2026-11-04
+**Last Commit:** 2026-11-09
 
 **URL:** https://github.com/openedx/xblock-drag-and-drop-v2
 
@@ -531,7 +531,7 @@ This XBlock allows embedding of Google documents and calendar, within an OpenedX
 
 **Status:** Active
 
-**Last Commit:** 2026-11-04
+**Last Commit:** 2026-11-09
 
 **URL:** https://github.com/openedx/xblock-google-drive
 
@@ -646,7 +646,7 @@ When the student clicks a hotspot icon, tooltip containing custom content is dis
 
 **Status:** Active
 
-**Last Commit:** 2026-11-04
+**Last Commit:** 2026-11-09
 
 **URL:** https://github.com/openedx/xblock-image-explorer
 
@@ -689,7 +689,7 @@ An XBlock provides a way to place dropdown questions inline with other text, for
 
 **Status:** Active
 
-**Last Commit:** 2026-11-04
+**Last Commit:** 2026-11-09
 
 **URL:** https://github.com/openedx/xblock-drag-and-drop-v2
 
@@ -774,7 +774,7 @@ This XBlock implements the consumer side of the LTI specification enabling integ
 
 **Status:** Active
 
-**Last Commit:** 2026-11-06
+**Last Commit:** 2026-11-14
 
 **URL:** https://github.com/openedx/xblock-lti-consumer
 
@@ -974,7 +974,7 @@ to simulate the workflow of real-life mentoring, within an edX course.
 
 **Status:** Active
 
-**Last Commit:** 2026-11-06
+**Last Commit:** 2026-11-09
 
 **URL:** https://github.com/open-craft/problem-builder
 
@@ -1131,7 +1131,7 @@ Authors can define items and their correct order from studio. This Xblock also s
 
 **Status:** Active
 
-**Last Commit:** 2026-11-05
+**Last Commit:** 2026-11-12
 
 **URL:** https://github.com/edly-io/xblock-sortable
 
@@ -1202,7 +1202,7 @@ Staff Graded Points XBlock
 
 **Status:** Active
 
-**Last Commit:** 2026-11-02
+**Last Commit:** 2026-11-14
 
 **URL:** https://github.com/openedx/staff_graded-xblock
 
@@ -1310,7 +1310,7 @@ It implements two openedx_filters pipelines to inject a form into the end unit X
 
 **Status:** Active
 
-**Last Commit:** 2026-11-06
+**Last Commit:** 2026-11-13
 
 **URL:** https://github.com/openedx/xblock-skill-tagging
 

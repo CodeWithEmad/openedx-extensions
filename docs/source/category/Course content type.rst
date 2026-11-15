@@ -144,7 +144,7 @@ The hinter is compatible with numerical input and text input type problems.
 
 **Status:** Active
 
-**Last Commit:** 2026-11-02
+**Last Commit:** 2026-11-14
 
 **URL:** https://github.com/openedx/crowdsourcehinter
 
@@ -165,7 +165,7 @@ Enhance your courses with interactive drag-and-drop problems, making learning mo
 
 **Status:** Active
 
-**Last Commit:** 2026-11-04
+**Last Commit:** 2026-11-09
 
 **URL:** https://github.com/openedx/xblock-drag-and-drop-v2
 
@@ -396,7 +396,7 @@ This XBlock implements the consumer side of the LTI specification enabling integ
 
 **Status:** Active
 
-**Last Commit:** 2026-11-06
+**Last Commit:** 2026-11-14
 
 **URL:** https://github.com/openedx/xblock-lti-consumer
 
@@ -619,7 +619,7 @@ Authors can define items and their correct order from studio. This Xblock also s
 
 **Status:** Active
 
-**Last Commit:** 2026-11-05
+**Last Commit:** 2026-11-12
 
 **URL:** https://github.com/edly-io/xblock-sortable
 
@@ -706,7 +706,7 @@ It implements two openedx_filters pipelines to inject a form into the end unit X
 
 **Status:** Active
 
-**Last Commit:** 2026-11-06
+**Last Commit:** 2026-11-13
 
 **URL:** https://github.com/openedx/xblock-skill-tagging
 
