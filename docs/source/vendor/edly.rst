@@ -63,7 +63,7 @@ Authors can define items and their correct order from studio. This Xblock also s
 
 **Status:** Active
 
-**Last Commit:** 2026-11-12
+**Last Commit:** 2026-11-19
 
 **URL:** https://github.com/edly-io/xblock-sortable
 

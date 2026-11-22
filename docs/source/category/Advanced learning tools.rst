@@ -209,7 +209,7 @@ It will save student state and report scores to the progress tab of the course. 
 
 **Status:** Active
 
-**Last Commit:** 2026-11-05
+**Last Commit:** 2026-11-17
 
 **URL:** https://github.com/overhangio/openedx-scorm-xblock
 

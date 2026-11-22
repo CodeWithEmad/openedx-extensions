@@ -308,7 +308,7 @@ The hinter is compatible with numerical input and text input type problems.
 
 **Status:** Active
 
-**Last Commit:** 2026-11-14
+**Last Commit:** 2026-11-16
 
 **URL:** https://github.com/openedx/crowdsourcehinter
 

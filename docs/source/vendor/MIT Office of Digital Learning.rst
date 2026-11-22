@@ -37,7 +37,7 @@ Staff Graded Points XBlock
 
 **Status:** Active
 
-**Last Commit:** 2026-11-14
+**Last Commit:** 2026-11-16
 
 **URL:** https://github.com/openedx/staff_graded-xblock
 
