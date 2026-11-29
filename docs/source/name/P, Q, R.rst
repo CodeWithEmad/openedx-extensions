@@ -132,7 +132,7 @@ For each resource, we show its title, link, short summary, preview screenshot, a
 
 **Status:** Active
 
-**Last Commit:** 2026-11-02
+**Last Commit:** 2026-11-23
 
 **URL:** https://github.com/openedx/RecommenderXBlock
 

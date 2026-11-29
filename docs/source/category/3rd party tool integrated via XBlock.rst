@@ -54,7 +54,7 @@ This XBlock allows embedding of Google documents and calendar, within an OpenedX
 
 **Status:** Active
 
-**Last Commit:** 2026-11-17
+**Last Commit:** 2026-11-23
 
 **URL:** https://github.com/openedx/xblock-google-drive
 
