@@ -77,7 +77,7 @@ It implements two openedx_filters pipelines to inject a form into the end unit X
 
 **Status:** Active
 
-**Last Commit:** 2026-11-30
+**Last Commit:** 2026-12-11
 
 **URL:** https://github.com/openedx/xblock-skill-tagging
 
