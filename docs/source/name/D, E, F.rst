@@ -56,7 +56,7 @@ Enhance your courses with interactive drag-and-drop problems, making learning mo
 
 **Status:** Active
 
-**Last Commit:** 2026-12-07
+**Last Commit:** 2026-12-14
 
 **URL:** https://github.com/openedx/xblock-drag-and-drop-v2
 
